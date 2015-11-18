@@ -2,11 +2,11 @@
 
 ###(Archie)-Signup to segue to new view where we can enter the following:
 
-1)First Name
-2)Last Name
-3)Picture
-4)UserName
-5)Password
+-First Name
+-Last Name
+-Picture
+-UserName
+-Password
 
 ###-(Guillermo) Deal with info back from sign up unwind segue
 
@@ -21,6 +21,6 @@
 
 -Take care of where they are on line
 -removing themselves from queue
-(Look up polling) NSTimer
+-(Look up polling) NSTimer
 -maybe later approximate time
 -maybe look into push notifications for queue status and/or text message
