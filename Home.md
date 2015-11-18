@@ -14,14 +14,14 @@
 ---------------------
 
 ###(Guillermo) - Professor View Table
--create table from queue data
--button to dequeue current student
--detail view from table of student name, picture, possibly question
+- create table from queue data
+- button to dequeue current student
+- detail view from table of student name, picture, possibly question
 
 ###(Archie)-Student Status Page
 
--Take care of where they are on line
--removing themselves from queue
--(Look up polling) NSTimer
--maybe later approximate time
--maybe look into push notifications for queue status and/or text message
+- Take care of where they are on line
+- removing themselves from queue
+- (Look up polling) NSTimer
+- maybe later approximate time
+- maybe look into push notifications for queue status and/or text message
