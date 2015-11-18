@@ -2,6 +2,7 @@
 
 ###(Archie)-Signup to segue to new view where we can enter the following:
 
+* 
 -First Name
 -Last Name
 -Picture
