@@ -2,12 +2,12 @@
 
 ###(Archie)-Signup to segue to new view where we can enter the following:
 
-* 
--First Name
--Last Name
--Picture
--UserName
--Password
+
+*First Name
+*Last Name
+*Picture
+*UserName
+*Password
 
 ###-(Guillermo) Deal with info back from sign up unwind segue
 
