@@ -17,12 +17,13 @@
 - maybe later approximate time
 - maybe look into push notifications for queue status and/or text message
 
-###-(Guillermo) Deal with info back from sign up unwind segue
+###-(Guillermo) - Login Page
+~~Deal with info back from sign up unwind segue~~
 
 ---------------------
 
 ###(Guillermo) - Professor View Table
-- create table from queue data
-- button to dequeue current student
+- ~~create table from queue data~~
+- ~~button to dequeue current student~~
 - detail view from table of student name, picture, possibly question
 
