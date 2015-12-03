@@ -19,11 +19,12 @@
 
 ###-(Guillermo) - Login Page
 ~~Deal with info back from sign up unwind segue~~
+~~Upload student image~~
 
 ---------------------
 
 ###(Guillermo) - Professor View Table
 - ~~create table from queue data~~
 - ~~button to dequeue current student~~
-- detail view from table of student name, picture, possibly question
-
+- ~~detail view from table of student name, picture, possibly question~~
+- ~~Add picture of student on tableview~~
